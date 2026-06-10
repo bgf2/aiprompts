@@ -1,0 +1,70 @@
+{
+  "updated": "2025-06-10",
+  "categories": [
+    {
+      "id": "writing",
+      "name": "Writing & Content",
+      "icon": "✍️",
+      "prompts": [
+        { "title": "Blog Post Writer", "desc": "Generate full SEO-optimized blog posts", "prompt": "Write a detailed, SEO-optimized blog post about [TOPIC]. Include an engaging introduction, 5 subheadings with 2-3 paragraphs each, a conclusion with CTA, and a meta description under 160 characters. Tone: [professional/casual]." },
+        { "title": "Email Rewriter", "desc": "Make any email clearer and more professional", "prompt": "Rewrite this email to be clear, concise, and professional. Remove filler words. Make the ask obvious. Keep it under 150 words:\n\n[PASTE EMAIL HERE]" },
+        { "title": "Thread Hook Generator", "desc": "Viral first lines for Twitter/X threads", "prompt": "Write 10 high-engagement opening lines for a Twitter thread about [TOPIC]. Each must create curiosity, make a bold claim, or start a story. No emojis. Max 280 characters each." },
+        { "title": "Story Expander", "desc": "Turn a rough idea into a full narrative", "prompt": "Expand this rough idea into a compelling 500-word short story with vivid details, dialogue, and a satisfying ending:\n\nIdea: [YOUR IDEA]" }
+      ]
+    },
+    {
+      "id": "coding",
+      "name": "Coding & Dev",
+      "icon": "💻",
+      "prompts": [
+        { "title": "Code Explainer", "desc": "Understand any code instantly", "prompt": "Explain this code line by line as if I'm a beginner. Then summarize what it does in one sentence. Then list any potential bugs or improvements:\n\n```\n[PASTE CODE]\n```" },
+        { "title": "Bug Finder", "desc": "Spot and fix bugs fast", "prompt": "You are a senior developer. Review this code for bugs, security issues, and performance problems. List each issue with: (1) what's wrong, (2) why it matters, (3) the fix with corrected code:\n\n```\n[PASTE CODE]\n```" },
+        { "title": "API Doc Writer", "desc": "Auto-generate clean API docs", "prompt": "Generate clean API documentation for this function/endpoint. Include: description, parameters table (name/type/required/description), return value, error codes, and a curl example:\n\n[PASTE FUNCTION/ENDPOINT]" },
+        { "title": "SQL Query Builder", "desc": "Natural language to SQL", "prompt": "Write a SQL query for: [DESCRIBE WHAT YOU WANT IN PLAIN ENGLISH]. Use [MySQL/PostgreSQL]. Optimize for performance. Add comments explaining each clause." }
+      ]
+    },
+    {
+      "id": "image",
+      "name": "Image Generation",
+      "icon": "🎨",
+      "prompts": [
+        { "title": "Photorealistic Portrait", "desc": "Midjourney/DALL-E portrait prompts", "prompt": "Photorealistic portrait of [SUBJECT], soft natural lighting, shallow depth of field, shot on Sony A7R IV with 85mm f/1.4 lens, golden hour, skin texture detail, 8K resolution --ar 2:3 --style raw" },
+        { "title": "Product Photography", "desc": "Clean product shots for e-commerce", "prompt": "Professional product photography of [PRODUCT], pure white background, studio lighting with soft shadows, shot from [angle], ultra-sharp focus, commercial quality, 4K --ar 1:1" },
+        { "title": "Cinematic Scene", "desc": "Movie-quality scene prompts", "prompt": "Cinematic still of [SCENE DESCRIPTION], anamorphic lens flare, moody color grading, film grain, directed by [director style e.g. Christopher Nolan], wide establishing shot, dramatic lighting --ar 16:9 --style cinematic" },
+        { "title": "Logo Concept", "desc": "Minimalist logo ideas", "prompt": "Minimalist logo for a company called [NAME] in the [INDUSTRY] space. Clean vector style, single color, works at small sizes, no text, geometric shapes, professional and modern --ar 1:1 --style minimalist" }
+      ]
+    },
+    {
+      "id": "study",
+      "name": "Study & Research",
+      "icon": "📚",
+      "prompts": [
+        { "title": "Concept Simplifier", "desc": "Explain anything simply", "prompt": "Explain [COMPLEX TOPIC] using the Feynman technique: first in simple terms a 10-year-old would understand, then with an analogy, then with a real-world example, then with the technical definition." },
+        { "title": "Exam Question Generator", "desc": "Practice questions from any material", "prompt": "You are a professor. Read this material and generate 10 exam questions: 3 multiple choice (with answer key), 3 short answer, 2 case study questions, and 2 critical thinking questions. Mark difficulty (easy/medium/hard):\n\n[PASTE MATERIAL]" },
+        { "title": "Research Summarizer", "desc": "Summarize papers in plain English", "prompt": "Summarize this research paper in plain English. Cover: (1) the problem it solves, (2) methodology in simple terms, (3) key findings, (4) limitations, (5) real-world applications. Max 300 words:\n\n[PASTE ABSTRACT OR PAPER]" },
+        { "title": "Flashcard Creator", "desc": "Turn notes into study flashcards", "prompt": "Convert these notes into 15 Anki-style flashcards. Format each as Q: [question] / A: [concise answer]. Focus on key concepts, definitions, and relationships. Notes:\n\n[PASTE NOTES]" }
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business & Strategy",
+      "icon": "📊",
+      "prompts": [
+        { "title": "SWOT Analyzer", "desc": "Full SWOT analysis for any business", "prompt": "Conduct a detailed SWOT analysis for [BUSINESS/IDEA]. For each quadrant (Strengths, Weaknesses, Opportunities, Threats), provide 5 specific points with brief explanations. End with 3 strategic recommendations." },
+        { "title": "Cold Outreach Email", "desc": "High-converting cold emails", "prompt": "Write a cold outreach email to [TARGET PERSON/COMPANY] offering [YOUR SERVICE/PRODUCT]. Use the AIDA framework. Make it personal, specific, under 120 words, with one clear CTA. Avoid: 'I hope this finds you well', 'touching base', 'synergy'." },
+        { "title": "Pricing Strategy", "desc": "Figure out what to charge", "prompt": "Help me price [PRODUCT/SERVICE]. My costs are [COSTS], target audience is [AUDIENCE], competitors charge [COMPETITOR PRICES]. Suggest 3 pricing tiers with rationale, psychological pricing tactics, and an upsell strategy." }
+      ]
+    },
+    {
+      "id": "tips",
+      "name": "AI Tips & Tricks",
+      "icon": "⚡",
+      "prompts": [
+        { "title": "Role + Context Formula", "desc": "The most effective prompt structure", "prompt": "Formula: 'You are a [ROLE] with [X years] experience in [FIELD]. I am a [YOUR ROLE]. [CONTEXT]. [TASK]. [FORMAT REQUIREMENTS]. [CONSTRAINTS].'\n\nExample: 'You are a senior UX designer with 10 years experience in fintech apps. I am a solo developer building a budgeting app. My users are 25-35 year old professionals. Design a dashboard layout that shows spending patterns. Give me 3 options with pros/cons. Keep it simple enough to build in React.'" },
+        { "title": "Chain of Thought", "desc": "Force better reasoning", "prompt": "Add to any prompt: 'Think step by step. Before giving your answer, show your reasoning process. Consider at least 3 different approaches. Then give your final recommendation and explain why it's best.'" },
+        { "title": "Output Formatter", "desc": "Get exactly the format you want", "prompt": "Add to any prompt: 'Format your response as: (1) [SECTION NAME]: [content], (2) [SECTION NAME]: [content]. Use bullet points for lists. Bold key terms. Keep each section under [N] words. Do not include preamble or meta-commentary.'" },
+        { "title": "Iterative Refinement", "desc": "Keep improving AI output", "prompt": "After any AI response, use: 'This is good but: (1) make it more [quality], (2) remove [element], (3) add more detail about [specific part], (4) change the tone to [tone], (5) give me 3 alternative versions of [specific section].'" }
+      ]
+    }
+  ]
+}
